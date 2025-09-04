@@ -1,7 +1,7 @@
 # pylint:disable=C0111,C0103
 
 def order_rank_per_customer(db):
-    pass  # YOUR CODE HERE
+     # YOUR CODE HERE
     query = """
     SELECT
         OrderID,
@@ -17,7 +17,7 @@ def order_rank_per_customer(db):
     return db.execute(query).fetchall()
 
 def order_cumulative_amount_per_customer(db):
-    pass  # YOUR CODE HERE
+     # YOUR CODE HERE
     query = """
     WITH OrderTotals AS (
         SELECT 
